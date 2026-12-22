@@ -53,7 +53,7 @@ I am a passionate programmer who enjoys learning new things. Although I am not t
 ## 📊 GitHub Stats
 
 [![GitHub stats](https://raw.githubusercontent.com/LuigimonSoft/LuigimonSoft/master/assets/stats/overview.svg?v=8d32d8d50a1b)](https://github.com/LuigimonSoft)
-[![Most used languages](https://raw.githubusercontent.com/LuigimonSoft/LuigimonSoft/master/assets/stats/languages.svg?v=aab4cfea8507)](https://github.com/LuigimonSoft?tab=repositories)
+[![Most used languages](https://raw.githubusercontent.com/LuigimonSoft/LuigimonSoft/master/assets/stats/languages.svg?v=d05701eaa327)](https://github.com/LuigimonSoft?tab=repositories)
 
 <sub>Language percentages are based on code in public, non-fork repositories.</sub>
 
